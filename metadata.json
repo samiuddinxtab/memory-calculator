@@ -1,6 +1,0 @@
-{
-  "name": "Calculator",
-  "description": "A clean Material You basic calculator with history, memory, and precise BigDecimal math.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
