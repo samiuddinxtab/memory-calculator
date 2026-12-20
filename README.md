@@ -39,6 +39,8 @@ The repository includes a POSIX Gradle wrapper (`gradlew`). On macOS or Linux, r
 
 The unit tests cover calculator evaluation and formatting, including decimal precision, precedence, parentheses, percentages, and error cases.
 
+Release builds are minified and require a local `keystore.properties` file and its referenced signing keystore in the project root. Keep both files private and backed up; they are ignored by Git.
+
 ## Project structure
 
 ```text
