@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <!-- Memory indicator and buttons -->
+    <string name="memory_indicator_format">m = %1$s</string>
+    <string name="key_mc">mc</string>
+    <string name="key_m_plus">m+</string>
+    <string name="key_m_minus">m-</string>
+    <string name="key_mr">mr</string>
+    <string name="cd_memory_clear">memory clear</string>
+    <string name="cd_memory_add">memory add</string>
+    <string name="cd_memory_subtract">memory subtract</string>
+    <string name="cd_memory_recall">memory recall</string>
+    <string name="cd_memory_indicator">Memory value %1$s</string>
+
+    <!-- Keypad labels -->
+    <string name="key_clear">C</string>
+    <string name="key_percent">%</string>
+    <string name="key_double_zero">00</string>
+    <string name="key_divide">÷</string>
+    <string name="key_multiply">×</string>
+    <string name="key_subtract">−</string>
+    <string name="key_add">+</string>
+    <string name="key_equals">=</string>
+
+    <!-- Keypad TalkBack content descriptions -->
+    <string name="cd_key_clear">clear all</string>
+    <string name="cd_key_percent">percent</string>
+    <string name="cd_key_double_zero">double zero</string>
+    <string name="cd_key_divide">divide</string>
+    <string name="cd_key_multiply">multiply</string>
+    <string name="cd_key_subtract">minus</string>
+    <string name="cd_key_add">plus</string>
+    <string name="cd_key_equals">equals</string>
+    <string name="cd_key_backspace">backspace, long press to clear all</string>
+    <string name="cd_key_decimal">decimal point</string>
+    <string name="cd_digit_format">%1$s</string>
+
+    <!-- Top bar & navigation actions -->
+    <string name="cd_open_history">Open history</string>
+    <string name="cd_close_history">Close history</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_clear_all_history">Clear all history</string>
+    <string name="cd_entry_more_options">More options</string>
+    <string name="cd_drag_handle_history">Swipe down to open history</string>
+
+    <!-- Display & feedback -->
+    <string name="error_divide_by_zero">Can\'t divide by zero</string>
+    <string name="error_invalid_expression">Invalid expression</string>
+    <string name="error_overflow">Number is too large</string>
+    <string name="snackbar_copied">Copied</string>
+    <string name="snackbar_pasted">Pasted</string>
+    <string name="snackbar_nothing_to_paste">Nothing valid to paste</string>
+    <string name="snackbar_history_cleared">History cleared</string>
+    <string name="snackbar_entry_deleted">Entry deleted</string>
+    <string name="menu_copy">Copy</string>
+    <string name="menu_paste">Paste</string>
+    <string name="menu_copy_all">Copy all</string>
+    <string name="menu_copy_result">Copy result only</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_delete">Delete</string>
+    <string name="cd_display_expression">Expression %1$s</string>
+    <string name="cd_display_expression_with_hint">%1$s. %2$s</string>
+    <string name="cd_display_result">Result %1$s</string>
+    <string name="cd_display_empty">0</string>
+    <string name="hint_tap_to_copy">Tap result to copy</string>
+    <string name="cd_swipe_to_delete_hint">Swipe left or right to delete last character</string>
+    <string name="share_chooser_title">Share calculation</string>
+    <string name="share_entry_format">%1$s = %2$s</string>
+
+    <!-- History screen -->
+    <string name="title_history">History</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+    <string name="history_result_format">= %1$s</string>
+    <string name="hint_load_history_entry">Load calculation</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your recent calculations will appear here so you can reuse or share them anytime.</string>
+    <string name="history_disabled_title">History is paused</string>
+    <string name="history_disabled_subtitle">Turn on calculation history in Settings to automatically save your results.</string>
+    <string name="history_open_settings">Open Settings</string>
+    <string name="dialog_clear_history_title">Clear all history?</string>
+    <string name="dialog_clear_history_message">This will permanently remove all saved calculations from this device.</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_undo">Undo</string>
+    <string name="cd_history_empty_illustration">Friendly illustration of a receipt and clock representing empty calculation history</string>
+
+    <!-- Settings screen -->
+    <string name="title_settings">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_feedback">Feedback</string>
+    <string name="settings_section_formatting">Formatting</string>
+    <string name="settings_section_history">History</string>
+    <string name="settings_section_display">Display</string>
+
+    <string name="setting_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED black</string>
+
+    <string name="setting_dynamic_color">Dynamic color</string>
+    <string name="setting_dynamic_color_desc">Match your wallpaper colors (Android 12+)</string>
+    <string name="setting_dynamic_color_unavailable">Requires Android 12 or higher</string>
+
+    <string name="setting_haptics">Haptic feedback</string>
+    <string name="setting_haptics_desc">Vibrate gently on each key press</string>
+
+    <string name="setting_sound">Key press sound</string>
+    <string name="setting_sound_desc">Play a subtle click when tapping keys</string>
+
+    <string name="setting_precision">Decimal precision</string>
+    <string name="precision_auto">Auto (up to 12 digits)</string>
+    <string name="precision_2">2 decimal places</string>
+    <string name="precision_4">4 decimal places</string>
+    <string name="precision_6">6 decimal places</string>
+    <string name="precision_8">8 decimal places</string>
+
+    <string name="setting_thousands_separator">Thousands separator</string>
+    <string name="separator_indian">Indian (5,24,895.50)</string>
+    <string name="separator_locale">Locale default</string>
+    <string name="separator_comma">Comma (1,234,567.50)</string>
+    <string name="separator_space">Space (1 234.56)</string>
+    <string name="separator_period">Period (1.234,56)</string>
+    <string name="separator_none">None (1234.56)</string>
+
+    <string name="setting_keep_screen_on">Keep screen on</string>
+    <string name="setting_keep_screen_on_desc">Prevent the display from sleeping while calculating</string>
+
+    <string name="setting_history_enabled">Save calculation history</string>
+    <string name="setting_history_enabled_desc">Record completed calculations locally</string>
+
+    <string name="setting_auto_delete">Auto-delete history</string>
+    <string name="auto_delete_never">Never</string>
+    <string name="auto_delete_7">After 7 days</string>
+    <string name="auto_delete_30">After 30 days</string>
+</resources>
